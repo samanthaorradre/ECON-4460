@@ -1,0 +1,8 @@
+git init
+git remote add origin https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_nba_schedules
+
+git remote -v
+
+git add.
+git commit -m "Initial commit"
+git push -u origin main
